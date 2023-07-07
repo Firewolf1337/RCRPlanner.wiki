@@ -1,4 +1,3 @@
-## Overview
 #### Start and login
 At first run, you need to login with your iRacing credentials to download all necessary files and data from the iRacing API.
 If you want, you can save the credentials so updating the data can be done without entering it again later. (Credentials are stored locally in your windows profile on your PC)
