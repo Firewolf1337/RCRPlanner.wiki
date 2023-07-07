@@ -20,6 +20,10 @@ In this view you also can set alarms for your preferred race by selecting the ti
 By clicking on the row of interest, it will show some more information (all weeks and cars) about the series.
 ![Races](/Firewolf1337/RCRPlanner/raw/master/doc/images/races.png)
 
+#### Season view
+The season view helps to keep track of your participation in your favorite series, so that you can better maximize your iRacing rewards.
+![Races](/Firewolf1337/RCRPlanner/raw/master/doc/images/season.png)
+
 #### Series view
 Here you can see all existing series in the season. By clicking on the ✰ you can mark the series as favorite and then can be filtered in races.
 Also by clicking a series, you can see some more details (weeks and cars).
